@@ -1,0 +1,3 @@
+- [GraphQL Spec](https://facebook.github.io/graphql/June2018/)
+- [Apollo Server](https://www.apollographql.com/docs/apollo-server/)
+- [Apollo GraphQL Connectors](https://github.com/apollographql/graphql-tools/blob/master/designs/connectors.md)
